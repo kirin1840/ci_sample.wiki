@@ -9,7 +9,7 @@ main.yml
 https://docs.github.com/ja/actions/reference/workflow-syntax-for-github-actions
 
 ```
-name: PlatformIO CI   #ワークフローの名前
+name: PlatformIO CI   ***#ワークフローの名前***
 
 on: [push] #リポジトリ内の任意のブランチにコードがプッシュされたときにトリガーされる
 
